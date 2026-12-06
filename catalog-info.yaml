@@ -5,10 +5,10 @@ metadata:
   name: web-bff-cn580004
   description: "Node.js sample service · CN580004 · team frontend"
   annotations:
-    github.com/project-slug: devopssimplify/web-bff-cn580004
+    github.com/project-slug: renaissance-apps/web-bff-cn580004
     backstage.io/kubernetes-id: web-bff-cn580004
     backstage.io/kubernetes-namespace: cn580004
-    backstage.io/source-location: url:https://github.com/devopssimplify/web-bff-cn580004
+    backstage.io/source-location: url:https://github.com/renaissance-apps/web-bff-cn580004
   tags:
     - nodejs
     - idp-managed
@@ -16,7 +16,7 @@ metadata:
     - network-code-cn580004
   links:
     - title: CI pipeline
-      url: https://github.com/devopssimplify/web-bff-cn580004/actions/workflows/renaissance-ci.yml
+      url: https://github.com/renaissance-apps/web-bff-cn580004/actions/workflows/renaissance-ci.yml
       icon: github
 spec:
   type: service
